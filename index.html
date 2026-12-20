@@ -94,6 +94,7 @@ p{margin:0 0 14px}
 
 /* sortie : e-mail et QR code Instagram */
 .betabadge{display:inline-flex;align-items:center;gap:10px;background:rgba(52,194,122,.14);color:#7ee2a8;border:1px solid rgba(52,194,122,.4);border-radius:999px;padding:7px 16px;font-weight:600;font-size:15px;margin-bottom:22px;text-decoration:none}
+.betabadge a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .betabadge i{width:9px;height:9px;border-radius:50%;background:#34c27a;box-shadow:0 0 0 4px rgba(52,194,122,.25)}
 .beta{padding:84px 0 24px;border-bottom:1px solid var(--line)}
 .beta h2{margin-bottom:16px} .beta p{max-width:42em}
@@ -158,12 +159,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
   <section class="hero">
     <div>
-      <a class="betabadge" href="https://apps.apple.com/app/id6832531000"><i></i><span lang="fr">Disponible sur l'App Store · −20 % avec le code LIFT20</span><span lang="en">Now on the App Store · 20% off with code LIFT20</span></a>
+      <p class="betabadge"><i></i><span lang="fr">Disponible sur <a href="https://apps.apple.com/app/id6832531000">l'App Store</a> et <a href="https://play.google.com/store/apps/details?id=com.bcadet.liftmetrics">Google Play</a> · −20 % sur Pro avec le code LIFT20</span><span lang="en">Now on the <a href="https://apps.apple.com/app/id6832531000">App Store</a> and <a href="https://play.google.com/store/apps/details?id=com.bcadet.liftmetrics">Google Play</a> · 20% off Pro with code LIFT20</span></p>
       <h1><span lang="fr">Ta barre laisse une trace. LiftMetrics la lit.</span><span lang="en">Every lift leaves a trace. LiftMetrics reads it.</span></h1>
       <p class="sub"><span lang="fr">Filme ton arraché, ton épaulé ou ton squat de profil avec ton iPhone ou ton téléphone Android. En moins d'une minute : la trajectoire de la barre, sa vitesse, une note sur 100 et ce qu'il faut corriger en priorité.</span><span lang="en">Film your snatch, clean or squat from the side with your iPhone or Android phone. In under a minute: the bar path, its velocity, a score out of 100 and what to fix first.</span></p>
       <div class="cta">
         <a class="btn main" href="https://apps.apple.com/app/id6832531000"><span lang="fr">Télécharger sur l'App Store</span><span lang="en">Download on the App Store</span></a>
-        <a class="btn" href="#beta"><span lang="fr">Android : rejoindre le test</span><span lang="en">Android: join the test</span></a>
+        <a class="btn main" href="https://play.google.com/store/apps/details?id=com.bcadet.liftmetrics"><span lang="fr">Télécharger sur Google Play</span><span lang="en">Get it on Google Play</span></a>
         <a class="btn" href="https://www.instagram.com/lift_metrics"><span lang="fr">Suivre sur Instagram</span><span lang="en">Follow on Instagram</span></a>
         <a class="btn" href="samples/"><span lang="fr">Voir des analyses réelles</span><span lang="en">See real analyses</span></a>
       </div>
@@ -309,38 +310,24 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
         </ul>
       </div>
     </div>
-    <p class="launch"><span lang="fr">Essai gratuit de 14 jours avec tout Pro, sans paiement : il s'arrête tout seul. Ensuite, l'arraché et l'épaulé-jeté restent gratuits et sans limite. <b>Lancement : −20 % sur Pro avec le code LIFT20</b> (500 premiers), à saisir dans l'app : écran Pro → « Utiliser un code ».</span><span lang="en">14-day free trial with everything in Pro, no payment: it ends on its own. After that, snatch and clean &amp; jerk stay free with no limit. <b>Launch offer: 20% off Pro with code LIFT20</b> (first 500), entered in the app: Pro screen → “Redeem a code”.</span></p>
+    <p class="launch"><span lang="fr">Essai gratuit de 14 jours avec tout Pro, sans paiement : il s'arrête tout seul. Ensuite, l'arraché et l'épaulé-jeté restent gratuits et sans limite. <b>Lancement : −20 % sur Pro.</b> Sur iPhone, avec le code LIFT20 (500 premiers), à saisir dans l'app : écran Pro → « Utiliser un code ». Sur Android, le prix réduit s'applique tout seul dans Google Play jusqu'au 1er février 2027.</span><span lang="en">14-day free trial with everything in Pro, no payment: it ends on its own. After that, snatch and clean &amp; jerk stay free with no limit. <b>Launch offer: 20% off Pro.</b> On iPhone, with code LIFT20 (first 500), entered in the app: Pro screen → “Redeem a code”. On Android, the reduced price applies automatically in Google Play until February 1, 2027.</span></p>
   </div>
 </section>
 
 <div class="wrap">
-  <section class="beta" id="beta">
-    <h2><span lang="fr">Android : le test est ouvert</span><span lang="en">Android: the test is open</span></h2>
-    <p class="muted"><span lang="fr">Sur iPhone, LiftMetrics est sur l'App Store. Sur Android, l'app arrive bientôt sur Google Play : en attendant, rejoins le test. Tu filmes tes barres pendant tes séances, tu me dis ce qui marche et ce qui coince.</span><span lang="en">On iPhone, LiftMetrics is on the App Store. On Android, the app is coming soon to Google Play: until then, join the test. Film your lifts during your sessions and tell me what works and what doesn't.</span></p>
-    <ul>
-      <li><span lang="fr">Gratuit, tout Pro débloqué pendant le test</span><span lang="en">Free, everything Pro unlocked during the test</span></li>
-      <li><span lang="fr"><b>Android</b> (Android 8 ou plus) : installation par Google Play. Envoie-moi l'adresse e-mail de ton compte Google Play, je t'ajoute à la liste des testeurs.</span><span lang="en"><b>Android</b> (Android 8 or later): installed through Google Play. Send me the email address of your Google Play account and I'll add you to the tester list.</span></li>
-    </ul>
+  <section class="beta" id="download">
+    <h2><span lang="fr">Disponible sur iPhone et Android</span><span lang="en">Available on iPhone and Android</span></h2>
+    <p class="muted"><span lang="fr">LiftMetrics est disponible sur l'App Store et sur Google Play. L'arraché et l'épaulé-jeté sont gratuits et sans limite, avec 14 jours d'essai gratuit de tout Pro, sans paiement.</span><span lang="en">LiftMetrics is available on the App Store and Google Play. Snatch and clean &amp; jerk are free with no limit, with a 14-day free trial of everything in Pro, no payment required.</span></p>
     <div class="cta">
-      <a class="btn main" href="https://ig.me/m/lift_metrics"><span lang="fr">Envoie ton e-mail Google Play sur Instagram</span><span lang="en">DM your Google Play email on Instagram</span></a>
-      <a class="btn" href="mailto:liftmetrics@icloud.com?subject=Test%20Android%20LiftMetrics"><span lang="fr">Ou par e-mail</span><span lang="en">Or by e-mail</span></a>
+      <a class="btn main" href="https://apps.apple.com/app/id6832531000"><span lang="fr">Télécharger sur l'App Store</span><span lang="en">Download on the App Store</span></a>
+      <a class="btn main" href="https://play.google.com/store/apps/details?id=com.bcadet.liftmetrics"><span lang="fr">Télécharger sur Google Play</span><span lang="en">Get it on Google Play</span></a>
     </div>
-    <p class="muted small"><span lang="fr">Je t'ajoute à la liste des testeurs et je t'envoie le lien personnellement.</span><span lang="en">I'll add you to the tester list and send you the link personally.</span></p>
   </section>
 
-  <section class="notify" id="notify">
+  <section class="notify" id="contact">
     <div>
-      <h2><span lang="fr">Bientôt sur Google Play</span><span lang="en">Coming soon to Google Play</span></h2>
-      <p class="muted"><span lang="fr">Sur Android ? Laisse ton e-mail : tu recevras un seul message, le jour de la sortie sur Google Play, avec le lien pour installer l'app. Ton adresse ne sert à rien d'autre. Sur iPhone, c'est déjà <a href="https://apps.apple.com/app/id6832531000">sur l'App Store</a>.</span><span lang="en">On Android? Leave your e-mail: you will get a single message, on Google Play launch day, with the link to install the app. Your address is used for nothing else. On iPhone, it's already <a href="https://apps.apple.com/app/id6832531000">on the App Store</a>.</span></p>
-      <form class="sub" id="sub" method="post" action="https://ac591684.sibforms.com/serve/MUIFAAZ_Wd0nZAXQ6JyvXSQsBR7ogETSZFtNY2ZoZEmttAM41-uBaOIUHT86EYPcaV7k9Rq77isDnQD-BWJlZJT71ovKuQZnWzUR8Hp3jK3Svp0ULmz0tuKhnEUjr1auuUqYnXiK3ED193eS-BXaydZ88MGJLrPYSEr4-C5Y0h5AUVqsLNqXLI89WIyT-TE-mDm7EmkgtIEcJmXbjA==">
-        <label for="sub-mail" class="sr"><span lang="fr">Ton adresse e-mail</span><span lang="en">Your e-mail address</span></label>
-        <input id="sub-mail" type="email" name="EMAIL" required autocomplete="email" placeholder="prenom@mail.com">
-        <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
-        <input type="hidden" name="locale" value="fr">
-        <button class="btn main" type="submit"><span lang="fr">M'avertir</span><span lang="en">Notify me</span></button>
-      </form>
-      <p class="sub-msg" id="sub-msg" role="status" aria-live="polite"></p>
-      <p class="muted small"><span lang="fr">Tu recevras un e-mail pour confirmer ton adresse. Vérifie tes spams. Désinscription en un clic. Envoi par Brevo, voir la <a href="privacy/">confidentialité</a>. Les nouveautés passent aussi par Instagram.</span><span lang="en">You will get an e-mail to confirm your address. Check your spam folder. One-click unsubscribe. Sent through Brevo, see the <a href="privacy/">privacy policy</a>. News also goes out on Instagram.</span></p>
+      <h2><span lang="fr">Une question, un retour ?</span><span lang="en">A question, some feedback?</span></h2>
+      <p class="muted"><span lang="fr">Une question, un retour, une barre à analyser ? Écris-moi sur Instagram : <a href="https://ig.me/m/lift_metrics">@lift_metrics</a>.</span><span lang="en">A question, feedback, a lift to analyse? Message me on Instagram: <a href="https://ig.me/m/lift_metrics">@lift_metrics</a>.</span></p>
     </div>
     <a class="qr" href="https://www.instagram.com/lift_metrics">
       <img src="img/qr_instagram.svg" alt="QR code Instagram @lift_metrics" width="200" height="200">
@@ -380,35 +367,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   }
   document.querySelectorAll(".lang button").forEach(function (b) { b.addEventListener("click", function () { set(b.dataset.l); }); });
   set(l);
-})();
-</script>
-<script>
-// Inscription à la liste de sortie (formulaire Brevo, envoi en arrière-plan)
-(function () {
-  var f = document.getElementById("sub"), m = document.getElementById("sub-msg");
-  if (!f) return;
-  var T = {
-    fr: { ok: "Merci ! Ouvre l'e-mail reçu pour confirmer ton adresse.", bad: "Cette adresse e-mail ne semble pas valide.", err: "L'envoi n'a pas abouti. Réessaie dans un instant." },
-    en: { ok: "Thanks! Open the e-mail you received to confirm your address.", bad: "This e-mail address does not look valid.", err: "Sending failed. Please try again in a moment." }
-  };
-  function lang() { return document.documentElement.dataset.l === "en" ? "en" : "fr"; }
-  function say(k, cls) { m.textContent = T[lang()][k]; m.className = "sub-msg " + cls; }
-  f.addEventListener("submit", function (e) {
-    e.preventDefault();
-    var mail = f.EMAIL.value.trim();
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)) { say("bad", "err"); f.EMAIL.focus(); return; }
-    f.locale.value = lang();
-    var b = f.querySelector("button"); b.disabled = true; m.textContent = "";
-    var x = new XMLHttpRequest();
-    x.open("POST", f.action + "?isAjax=1");
-    x.onload = function () {
-      b.disabled = false;
-      var r = {}; try { r = JSON.parse(x.responseText); } catch (err) {}
-      if (x.status === 200 && r.success) { say("ok", "ok"); f.reset(); } else { say("err", "err"); }
-    };
-    x.onerror = function () { b.disabled = false; say("err", "err"); };
-    x.send(new FormData(f));
-  });
 })();
 </script>
 </body>
